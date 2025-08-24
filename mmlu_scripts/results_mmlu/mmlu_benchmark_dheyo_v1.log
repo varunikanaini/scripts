@@ -1,0 +1,72 @@
+2025-07-18 09:12:02,836 - INFO - Retrying request to /chat/completions in 0.416097 seconds
+2025-07-18 09:12:02,837 - INFO - Retrying request to /chat/completions in 0.385857 seconds
+2025-07-18 09:12:02,837 - INFO - Retrying request to /chat/completions in 0.379845 seconds
+2025-07-18 09:12:02,837 - INFO - Retrying request to /chat/completions in 0.428459 seconds
+2025-07-18 09:12:03,218 - INFO - Retrying request to /chat/completions in 0.945160 seconds
+2025-07-18 09:12:03,224 - INFO - Retrying request to /chat/completions in 0.919734 seconds
+2025-07-18 09:12:03,254 - INFO - Retrying request to /chat/completions in 0.932246 seconds
+2025-07-18 09:12:03,267 - INFO - Retrying request to /chat/completions in 0.925563 seconds
+2025-07-18 09:12:04,145 - ERROR - Unexpected error on http://127.0.0.1:8801/v1/ (attempt 1): Connection error.
+2025-07-18 09:12:04,165 - ERROR - Unexpected error on http://127.0.0.1:8803/v1/ (attempt 1): Connection error.
+2025-07-18 09:12:04,189 - ERROR - Unexpected error on http://127.0.0.1:8800/v1/ (attempt 1): Connection error.
+2025-07-18 09:12:04,195 - ERROR - Unexpected error on http://127.0.0.1:8802/v1/ (attempt 1): Connection error.
+2025-07-18 09:12:06,149 - INFO - Retrying request to /chat/completions in 0.443551 seconds
+2025-07-18 09:12:06,168 - INFO - Retrying request to /chat/completions in 0.419107 seconds
+2025-07-18 09:12:06,193 - INFO - Retrying request to /chat/completions in 0.484412 seconds
+2025-07-18 09:12:06,199 - INFO - Retrying request to /chat/completions in 0.406973 seconds
+2025-07-18 09:12:06,588 - INFO - Retrying request to /chat/completions in 0.919183 seconds
+2025-07-18 09:12:06,593 - INFO - Retrying request to /chat/completions in 0.993635 seconds
+2025-07-18 09:12:06,607 - INFO - Retrying request to /chat/completions in 0.883725 seconds
+2025-07-18 09:12:06,679 - INFO - Retrying request to /chat/completions in 0.860738 seconds
+2025-07-18 09:12:07,493 - ERROR - Unexpected error on http://127.0.0.1:8802/v1/ (attempt 2): Connection error.
+2025-07-18 09:12:07,509 - ERROR - Unexpected error on http://127.0.0.1:8803/v1/ (attempt 2): Connection error.
+2025-07-18 09:12:07,541 - ERROR - Unexpected error on http://127.0.0.1:8800/v1/ (attempt 2): Connection error.
+2025-07-18 09:12:07,588 - ERROR - Unexpected error on http://127.0.0.1:8801/v1/ (attempt 2): Connection error.
+2025-07-18 09:12:09,497 - INFO - Retrying request to /chat/completions in 0.450641 seconds
+2025-07-18 09:12:09,512 - INFO - Retrying request to /chat/completions in 0.447875 seconds
+2025-07-18 09:12:09,543 - INFO - Retrying request to /chat/completions in 0.485597 seconds
+2025-07-18 09:12:09,591 - INFO - Retrying request to /chat/completions in 0.379032 seconds
+2025-07-18 09:12:09,949 - INFO - Retrying request to /chat/completions in 0.906825 seconds
+2025-07-18 09:12:09,961 - INFO - Retrying request to /chat/completions in 0.795580 seconds
+2025-07-18 09:12:09,971 - INFO - Retrying request to /chat/completions in 0.859065 seconds
+2025-07-18 09:12:10,031 - INFO - Retrying request to /chat/completions in 0.840822 seconds
+2025-07-18 09:12:10,759 - ERROR - Unexpected error on http://127.0.0.1:8803/v1/ (attempt 3): Connection error.
+2025-07-18 09:12:10,759 - ERROR - All 3 attempts failed for a prompt on http://127.0.0.1:8803/v1/.
+2025-07-18 09:12:10,761 - INFO - Retrying request to /chat/completions in 0.493796 seconds
+2025-07-18 09:12:10,832 - ERROR - Unexpected error on http://127.0.0.1:8801/v1/ (attempt 3): Connection error.
+2025-07-18 09:12:10,832 - ERROR - All 3 attempts failed for a prompt on http://127.0.0.1:8801/v1/.
+2025-07-18 09:12:10,835 - INFO - Retrying request to /chat/completions in 0.463143 seconds
+2025-07-18 09:12:10,858 - ERROR - Unexpected error on http://127.0.0.1:8802/v1/ (attempt 3): Connection error.
+2025-07-18 09:12:10,858 - ERROR - All 3 attempts failed for a prompt on http://127.0.0.1:8802/v1/.
+2025-07-18 09:12:10,860 - INFO - Retrying request to /chat/completions in 0.462443 seconds
+2025-07-18 09:12:10,874 - ERROR - Unexpected error on http://127.0.0.1:8800/v1/ (attempt 3): Connection error.
+2025-07-18 09:12:10,874 - ERROR - All 3 attempts failed for a prompt on http://127.0.0.1:8800/v1/.
+2025-07-18 09:12:10,876 - INFO - Retrying request to /chat/completions in 0.446469 seconds
+2025-07-18 09:12:11,256 - INFO - Retrying request to /chat/completions in 0.814356 seconds
+2025-07-18 09:12:11,299 - INFO - Retrying request to /chat/completions in 0.854648 seconds
+2025-07-18 09:12:11,325 - INFO - Retrying request to /chat/completions in 0.801439 seconds
+2025-07-18 09:12:11,325 - INFO - Retrying request to /chat/completions in 0.888374 seconds
+2025-07-18 09:12:12,073 - ERROR - Unexpected error on http://127.0.0.1:8800/v1/ (attempt 1): Connection error.
+2025-07-18 09:12:12,129 - ERROR - Unexpected error on http://127.0.0.1:8803/v1/ (attempt 1): Connection error.
+2025-07-18 09:12:12,156 - ERROR - Unexpected error on http://127.0.0.1:8801/v1/ (attempt 1): Connection error.
+2025-07-18 09:12:12,216 - ERROR - Unexpected error on http://127.0.0.1:8802/v1/ (attempt 1): Connection error.
+2025-07-18 09:12:14,076 - INFO - Retrying request to /chat/completions in 0.390861 seconds
+2025-07-18 09:12:14,132 - INFO - Retrying request to /chat/completions in 0.390573 seconds
+2025-07-18 09:12:14,160 - INFO - Retrying request to /chat/completions in 0.446133 seconds
+2025-07-18 09:12:14,220 - INFO - Retrying request to /chat/completions in 0.460147 seconds
+2025-07-18 09:12:14,468 - INFO - Retrying request to /chat/completions in 0.774333 seconds
+2025-07-18 09:12:14,525 - INFO - Retrying request to /chat/completions in 0.840275 seconds
+2025-07-18 09:12:14,607 - INFO - Retrying request to /chat/completions in 0.835997 seconds
+2025-07-18 09:12:14,681 - INFO - Retrying request to /chat/completions in 0.911767 seconds
+2025-07-18 09:12:15,244 - ERROR - Unexpected error on http://127.0.0.1:8800/v1/ (attempt 2): Connection error.
+2025-07-18 09:12:15,367 - ERROR - Unexpected error on http://127.0.0.1:8803/v1/ (attempt 2): Connection error.
+2025-07-18 09:12:15,445 - ERROR - Unexpected error on http://127.0.0.1:8801/v1/ (attempt 2): Connection error.
+2025-07-18 09:12:15,595 - ERROR - Unexpected error on http://127.0.0.1:8802/v1/ (attempt 2): Connection error.
+2025-07-18 09:12:17,248 - INFO - Retrying request to /chat/completions in 0.452262 seconds
+2025-07-18 09:12:17,371 - INFO - Retrying request to /chat/completions in 0.434793 seconds
+2025-07-18 09:12:17,447 - INFO - Retrying request to /chat/completions in 0.427327 seconds
+2025-07-18 09:12:17,598 - INFO - Retrying request to /chat/completions in 0.407815 seconds
+2025-07-18 09:12:17,702 - INFO - Retrying request to /chat/completions in 0.851983 seconds
+2025-07-18 09:12:17,807 - INFO - Retrying request to /chat/completions in 0.890718 seconds
+2025-07-18 09:12:17,876 - INFO - Retrying request to /chat/completions in 0.829093 seconds
+2025-07-18 09:12:18,007 - INFO - Retrying request to /chat/completions in 0.817486 seconds

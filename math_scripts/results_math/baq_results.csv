@@ -1,0 +1,501 @@
+index,correct_answer,predicted_answer,is_correct
+0,"\left( 3, \frac{\pi}{2} \right)","\left(3, \frac{\pi}{2}\right)",True
+1,p - q,,False
+2,\frac{14}{3},\dfrac{14}{3},True
+3,9,9,True
+4,\text{Evelyn},Evelyn,True
+5,42,42,True
+6,27,27,True
+7,90^\circ,90,True
+8,3\sqrt{13},3\sqrt{13},True
+9,4,3,False
+10,2220,2220,True
+11,\frac{3}{56},92,False
+12,284,284,True
+13,5,5,True
+14,\sqrt{51},\sqrt{51},True
+15,6 - 5i,6 - 5i,True
+16,-50,-50,True
+17,\pi,\pi,True
+18,28,60,False
+19,3,3,True
+20,6+9i,117 + 41i,False
+21,13535,6,False
+22,5,\dfrac{7}{4},False
+23,x=5,5,False
+24,10,49\%,False
+25,"1,-2","-2, 1",False
+26,144,144,True
+27,78,78,True
+28,-2 + 7i,-2 + 7i,True
+29,225,225,True
+30,52_8,52_8,True
+31,11\sqrt2,11\sqrt{2},True
+32,720,720,True
+33,\frac{243}{625},\dfrac{243}{625},True
+34,-125,-125,True
+35,3,0,False
+36,"3, 5, 7",7,False
+37,72,72,True
+38,2000,2000,True
+39,23,23,True
+40,12,"12 \, \text{cm}",False
+41,17,17,True
+42,4,2,False
+43,70 \sqrt{2},99,False
+44,1.25,0.90,False
+45,2,2,True
+46,6,6,True
+47,5,5,True
+48,\frac{3}{2},\dfrac{3}{2},True
+49,83,83,True
+50,203,203,True
+51,x^5 - x^4 + x^3 - x^2 + x - 1,x^5 - x^4 + x^3 - x^2 + x - 1,True
+52,12,12,True
+53,-\frac{\pi}{6},-\dfrac{\pi}{6},True
+54,0.15,0.15,True
+55,3,3,True
+56,11,11,True
+57,16,16,True
+58,9901,9901,True
+59,5,5,True
+60,"(6,31,-1)","(6, 31, -1)",True
+61,-256,-256,True
+62,4,4,True
+63,10,10,True
+64,\frac{35}{64},-\dfrac{35}{64},False
+65,1,1,True
+66,x^3+3x-6,x^3 + 3x - 6,True
+67,10,10\%,True
+68,46,46^\circ,True
+69,-1,-1,True
+70,40_9,40_9,True
+71,2516_8,12536_8,False
+72,3,3,True
+73,\frac{3\sqrt{3}}{4},\dfrac{3\sqrt{3}}{4},True
+74,\cot x,\cot x,True
+75,\frac{11}{36},\dfrac{7}{36},False
+76,0,0,True
+77,4,4,True
+78,"(-2,1)","(-2, 1)",True
+79,2,2,True
+80,501,50,False
+81,3,3,True
+82,\frac{3}{2},\dfrac{3}{5},False
+83,2,2,True
+84,-1,-1,True
+85,\sqrt{5},\sqrt{5},True
+86,240,240,True
+87,1,1,True
+88,2,2,True
+89,21,21,True
+90,\frac{3}{2},\dfrac{3}{2},True
+91,1,3,False
+92,\frac{448}{15625},0.028672,False
+93,33,33,True
+94,80,30,False
+95,-4,-4,True
+96,1 \pm \sqrt{19},,False
+97,\text{east},\text{East},True
+98,2k+2,2k + 2,True
+99,\begin{pmatrix} -1/3 \\ 2/3 \\ 5/3 \end{pmatrix},\begin{pmatrix} -\dfrac{1}{3} \\ \dfrac{2}{3} \\ \dfrac{5}{3} \end{pmatrix},False
+100,145^\circ,35,False
+101,850,\dfrac{1}{6},False
+102,(a+5)(b+2),(a + 5)(b + 2),True
+103,"(3,4]",\lambda > 1,False
+104,40,20,False
+105,29,14.5,False
+106,\frac43,\dfrac{4}{3},True
+107,9,9,True
+108,2,2,True
+109,120^\circ,135^\circ,False
+110,504,2016,False
+111,210,210,True
+112,13,13,True
+113,8000,8000,True
+114,-5,-5,True
+115,1260,630,False
+116,2,2,True
+117,3,3,True
+118,81,81,True
+119,-9,3,False
+120,\text{even},even,True
+121,6,6,True
+122,9,9,True
+123,8,8,True
+124,\frac{11}{2},\dfrac{11}{2},True
+125,-3,-3,True
+126,1+274i,1 + 274i,True
+127,4210_{5},4210,False
+128,36,10,False
+129,\frac{3840}{289},\dfrac{3840}{289},True
+130,13,13,True
+131,8,8,True
+132,4,4,True
+133,120,120,True
+134,16,16,True
+135,9,9,True
+136,64,64,True
+137,204_5,204_5,True
+138,\frac{1}{3},\dfrac{1}{5},False
+139,1,1,True
+140,13,13,True
+141,2,2,True
+142,28800,28800,True
+143,3 \sqrt{5},3\sqrt{5},True
+144,"(15,-29)","(15, -29)",True
+145,-2,\dfrac{1 + \sqrt{5}}{2},False
+146,\frac{\sqrt{3}}{3},\dfrac{\sqrt{3}}{3},True
+147,16,16,True
+148,11,11,True
+149,49,49,True
+150,1,1,True
+151,144,144,True
+152,8,8,True
+153,\frac{2}{21},\dfrac{2}{21},True
+154,2\sqrt{113},10,False
+155,\frac{1}{4},\dfrac{1}{4},True
+156,30^\circ,,False
+157,\frac65,\dfrac{6}{5},True
+158,2107,2107,True
+159,3.21,3.21,True
+160,18,18,True
+161,6,6,True
+162,\dfrac{17}{50},\dfrac{17}{50},True
+163,-\frac{35}{9},-\dfrac{35}{9},True
+164,-\sqrt{3},-\sqrt{3},True
+165,\frac{4}{9},\dfrac{4}{9},True
+166,\frac{270}7\text{ degrees},30,False
+167,65,65,True
+168,19,25,False
+169,12,12,True
+170,1736,1736,True
+171,\frac{13}{15},\dfrac{13}{15},True
+172,350,350,True
+173,4,4,True
+174,2,2,True
+175,3,3,True
+176,.0000672,0.00672,False
+177,30^\circ,30,True
+178,60,60,True
+179,5x - 7y + 11z + 4 = 0,5x - 7y + 11z + 4 = 0,True
+180,3,2,False
+181,\frac{\sqrt{3}}{3},\dfrac{\sqrt{3}}{3},True
+182,1251,1251,True
+183,23,23,True
+184,"(2,\infty)","[2, \infty)",False
+185,1,1,True
+186,7,9,False
+187,7,7,True
+188,6,6,True
+189,160,160,True
+190,\frac{13}{18},\dfrac{1}{36},False
+191,0,0,True
+192,30,30,True
+193,4,4,True
+194,\frac{1}{4},\dfrac{1}{4},True
+195,24,24,True
+196,1600,"24,\!238",False
+197,6,6,True
+198,"10,\!080",10080,False
+199,17,17,True
+200,40,40,True
+201,66,66,True
+202,\frac{2}{3},\dfrac{2}{3},True
+203,12,12,True
+204,0,4,False
+205,\begin{pmatrix} -2 \\ -14 \\ -7 \end{pmatrix},\begin{pmatrix} -2 \\ -14 \\ -7 \end{pmatrix},True
+206,"\left( \frac{3}{2}, -13 \right)","\left( \frac{3}{2}, -13 \right)",True
+207,28,28,True
+208,1,1,True
+209,16,16,True
+210,10,12,False
+211,5,5,True
+212,56,56,True
+213,2,1,False
+214,110,,False
+215,2,2,True
+216,6,6,True
+217,"11,\! 111,\! 111,\! 100",,False
+218,"(-1,6)","(-1,\ 6)",True
+219,\frac{1}{2},\dfrac{5}{12},False
+220,\frac{16}{27},\dfrac{2}{27},False
+221,900,900,True
+222,54,\dfrac{2}{3},False
+223,14,14,True
+224,\frac{9}{256},\dfrac{9}{256},True
+225,11,11,True
+226,3,3,True
+227,\text{(C)},E,False
+228,288 \pi,1728\pi,False
+229,90,90,True
+230,\frac{16}{5},\dfrac{16}{5},True
+231,10,10,True
+232,\frac{1997}{2},998,False
+233,30^\circ,30,True
+234,34,34,True
+235,\frac 59,\dfrac{5}{9},True
+236,12,12,True
+237,22,22,True
+238,-4,-4,True
+239,16,15,False
+240,116,154,False
+241,17,17,True
+242,"\$32,\!348",43601,False
+243,3,3,True
+244,8,8,True
+245,-13x+3,-13x + 3,True
+246,8,2,False
+247,\frac{10}{11},\dfrac{10}{11},True
+248,\begin{pmatrix} -1 & 0 \\ 0 & -1 \end{pmatrix},\begin{pmatrix} -1 & 0 \\ 0 & -1 \end{pmatrix},True
+249,17,17,True
+250,13,13,True
+251,540,540,True
+252,81,81,True
+253,\frac{1}{8},\dfrac{1}{8},True
+254,28,28,True
+255,\text{(E)},E,True
+256,\frac{8}{21},\dfrac{8}{21},True
+257,864 \mbox{ inches}^2,864,True
+258,16,16,True
+259,22,22,True
+260,120^\circ,120,True
+261,76^\circ,76,True
+262,4,4,True
+263,15,15,True
+264,1\frac{4}{5},\dfrac{5}{2},False
+265,4005,4005,True
+266,\dfrac{33}{100},\dfrac{33}{100},True
+267,180^\circ,90,False
+268,1,1,True
+269,6,6,True
+270,10,10,True
+271,333,333,True
+272,1030,10,False
+273,1250,"1,\!250",False
+274,18+2\pi,18 + 2\pi,True
+275,7,7,True
+276,11,11,True
+277,\sqrt{53},\sqrt{53},True
+278,255,255,True
+279,7\pi,7\pi,True
+280,8,8,True
+281,36^\circ,36^\circ,True
+282,129,497,False
+283,1,1,True
+284,3 \pm 2 \sqrt{2},3 + 2\sqrt{2},False
+285,440,440,True
+286,\frac{17}{21},\dfrac{1}{3},False
+287,36,36,True
+288,7,7,True
+289,16,16,True
+290,4,4,True
+291,63,63,True
+292,898,,False
+293,"\left(\frac{3}{5},\frac{8}{3}\right]","\left( \frac{3}{5}, \frac{8}{3} \right]",True
+294,58,71,False
+295,11,9,False
+296,\text{(B)},B,True
+297,103,103,True
+298,\begin{pmatrix} -18 \\ -49 \\ 96 \end{pmatrix},\begin{pmatrix} -18 \\ -34 \\ 96 \end{pmatrix},False
+299,63,63,True
+300,12,12,True
+301,5.4 \text{ cents},5.3,False
+302,5,4,False
+303,28,21,False
+304,9,9,True
+305,\frac9{19},\dfrac{9}{19},True
+306,6,2,False
+307,"(-\infty, 0]","(-\infty, 0]",True
+308,1+2\sqrt{3},\dfrac{\sqrt{3}}{4},False
+309,14,14,True
+310,49,49,True
+311,3,3,True
+312,"(5,\infty)","(5, \infty)",True
+313,12\pi,12\pi,True
+314,"(2,4)","(2,\ 4)",True
+315,41,41,True
+316,12,12,True
+317,0,0,True
+318,\frac{11+9a}{20},\dfrac{9a + 11}{20},False
+319,-128,-128,True
+320,-\frac{24}{25},-\dfrac{24}{25},True
+321,10,10,True
+322,-1,-1,True
+323,\frac{1}{3},\dfrac{1}{3},True
+324,120,150,False
+325,4,4,True
+326,\frac{9}{100},\dfrac{9}{100},True
+327,15,15,True
+328,3,3,True
+329,4,4,True
+330,1940,1940,True
+331,\frac{13}{6},\dfrac{\sqrt{179}}{6},False
+332,2,4,False
+333,3,3,True
+334,-120,0,False
+335,3,3,True
+336,26000,25974,False
+337,6,6,True
+338,4343_6,4343,False
+339,2k,2k,True
+340,55^\circ,84^\circ,False
+341,-2,-2,True
+342,2,2,True
+343,"58,500",65000,False
+344,5,5,True
+345,1,1,True
+346,66,66,True
+347,6r^2-4r-24,6r^2 - 4r - 24,True
+348,4495,4495,True
+349,10080,10080,True
+350,4,4,True
+351,\frac{1}{16},\dfrac{1}{16},True
+352,11 \sqrt{5} + 11,50,False
+353,480,480,True
+354,81,77,False
+355,100,65,False
+356,"(-\sqrt{3}, \sqrt{3})","(-\sqrt{3}, \sqrt{3})",True
+357,4,4,True
+358,\text{ellipse},B,False
+359,6,6,True
+360,\frac{7}{4},\dfrac{7}{4},True
+361,16 \sqrt{3},16\sqrt{3},True
+362,\frac14,\dfrac{1}{4},True
+363,2,2,True
+364,"(1,-16,-4,43)","(1, 0, -16, -4)",False
+365,8,8,True
+366,4,4,True
+367,1,1,True
+368,31,21,False
+369,21,189,False
+370,-41,-41,True
+371,17,17,True
+372,90^\circ,105^\circ,False
+373,1+2i,1 + 2i,True
+374,4,4,True
+375,25,25,True
+376,"(8,-2)","(8, -2)",True
+377,6,1,False
+378,3,3,True
+379,12,12^{\mathrm{th}} \text{ grade},False
+380,"(0,9) \cup (9,36)","(0, 9) \cup (9, 36)",True
+381,\frac{1}{2},\dfrac{7}{9},False
+382,\frac{20000}{\pi},\dfrac{20000}{\pi},True
+383,"x \in [-2,7]","[-2, 7]",False
+384,15x - 80,15x - 80,True
+385,22,23,False
+386,11,11,True
+387,18,28,False
+388,\frac{11}{2},\dfrac{11}{2},True
+389,\frac{\sqrt{21}}{5},\dfrac{\sqrt{21}}{5},True
+390,12,12,True
+391,0,0,True
+392,\sqrt{66},,False
+393,\frac 34,\dfrac{3}{4},True
+394,-\frac{3}{8},-\dfrac{3}{8},True
+395,4,4,True
+396,2,2,True
+397,23,23,True
+398,\text{Navin},Navin,False
+399,326.5,326.5,True
+400,\frac{14}{3},14(\sqrt{2} - 1),False
+401,\frac{13}{4},\dfrac{13}{4},True
+402,1 - 12i,1 - 12i,True
+403,3,1,False
+404,3,3,True
+405,60,60,True
+406,0,0,True
+407,9,9,True
+408,\begin{pmatrix} 1/5 \\ -18/5 \end{pmatrix},\begin{pmatrix} \dfrac{1}{5} \\ -\dfrac{18}{5} \end{pmatrix},False
+409,2 \sqrt{5},2\sqrt{5},True
+410,6,6,True
+411,60,60,True
+412,406,16,False
+413,5r^5,5r^5,True
+414,10,10,True
+415,9,9,True
+416,\frac{1}{8},\dfrac{1}{8},True
+417,-2,-2,True
+418,2\sqrt{5},2\sqrt{5},True
+419,\begin{pmatrix} -7 \\ 16 \\ 5 \end{pmatrix},\begin{pmatrix} -7 \\ 16 \\ 5 \end{pmatrix},True
+420,\begin{pmatrix} 16/49 \\ 48/49 \\ 24/49 \end{pmatrix},\begin{pmatrix} \dfrac{16}{49} \\ \dfrac{48}{49} \\ \dfrac{24}{49} \end{pmatrix},True
+421,27,21,False
+422,"\{1\pm\sqrt{5},-2\}",1,False
+423,1440,1440,True
+424,600,600,True
+425,3R^2,,False
+426,6\sqrt{2},6\sqrt{2},True
+427,29,29,True
+428,64,64,True
+429,50,50,True
+430,4.5,4.5,True
+431,"\left[ \frac{\pi^2}{8}, \frac{5 \pi^2}{4} \right]","\left[ \dfrac{\pi^2}{8}, \dfrac{5\pi^2}{4} \right]",True
+432,331,0,False
+433,.35625,0.35625,True
+434,32,32,True
+435,"(-\infty, 2) \cup (3, \infty)","(-\infty, 2) \cup (3, \infty)",True
+436,4,4,True
+437,3,3,True
+438,4,4,True
+439,x^8 + x^7 + x^6 + x^5 + x^4 + x^3 + x^2 + x + 1,x^8 + x^7 + x^6 + x^5 + x^4 + x^3 + x^2 + x + 1,True
+440,14,14,True
+441,550,550,True
+442,256,256,True
+443,45,45,True
+444,\frac{1}{2},\dfrac{(a^2 + b^2)^2}{8ab},False
+445,15,15,True
+446,8,8,True
+447,9,\text{No valid solution},False
+448,44,44,True
+449,47,47,True
+450,64,64,True
+451,\frac{639}{40},\dfrac{639}{40},True
+452,143,143,True
+453,10,10,True
+454,y = 2x + 3,y = 2x + 3,True
+455,6,6,True
+456,"-2,1",-2,False
+457,0,0,True
+458,41,41,True
+459,\$18.90,18.90,True
+460,75^\circ,40,False
+461,12,12,True
+462,59,59,True
+463,2,2,True
+464,9,9,True
+465,121,121,True
+466,8 \pi,9\pi,False
+467,15\mbox{ cm}^2,15,True
+468,8,8,True
+469,25,25,True
+470,27648,27648,True
+471,84,84,True
+472,137 \frac{1}{2},137\frac{1}{2},True
+473,7,7,True
+474,3,3,True
+475,29,29,True
+476,200,200,True
+477,2,2,True
+478,\frac{2}{1005},-\dfrac{2}{1005},False
+479,2,2,True
+480,1,1,True
+481,8n^2 + 4n + 1,0.14,False
+482,202,202,True
+483,\frac{8}{15},\dfrac{8}{15},True
+484,10,10,True
+485,13,12,False
+486,216,216,True
+487,2,2,True
+488,\$36,36,True
+489,15,15,True
+490,14,16,False
+491,64,72,False
+492,y = -2x,y = -2x,True
+493,20,20,True
+494,\frac{1}{4},,False
+495,"(2,12) \cup (12,102)","(2, 12) \cup (12, 102)",True
+496,\frac{5}{13},\dfrac{5}{13},True
+497,\frac{7}{2},\dfrac{13}{4},False
+498,-1,-1,True
+499,106^\circ,106^\circ,True
